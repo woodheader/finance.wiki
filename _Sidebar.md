@@ -1,4 +1,4 @@
-* <a href="https://github.com/woodheader/finance/wiki/%E6%94%AF%E4%BB%98%E5%AF%B9%E8%B4%A6%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E8%AF%B4%E6%98%8E%E4%B9%A6" target="_blank">支付对账系统设计说明书</a>
+* <a href="https://github.com/woodheader/finance/wiki/%E6%94%AF%E4%BB%98%E5%AF%B9%E8%B4%A6%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E8%AF%B4%E6%98%8E%E4%B9%A6" target="_blank">对账系统设计说明书</a>
 * <a href="https://github.com/woodheader/finance/wiki/%E6%A6%82%E8%BF%B0" target="_blank">概述</a>
 * <a href="https://github.com/woodheader/finance/wiki/%E9%97%AE%E7%AD%94" target="_blank">问答</a>
 * <a href="https://github.com/woodheader/finance/wiki/%E6%95%B4%E4%BD%93%E8%AE%BE%E8%AE%A1" target="_blank">整体设计</a>
